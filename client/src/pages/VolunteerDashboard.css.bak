@@ -1,0 +1,924 @@
+/* Volunteer Dashboard Styles */
+.volunteer-dashboard {
+    display: flex;
+    min-height: 100vh;
+    background: #f1f5f9;
+}
+
+/* Sidebar - Volunteer specific */
+.dashboard-sidebar.volunteer {
+    width: 280px;
+    background: linear-gradient(180deg, #059669 0%, #065f46 100%);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    height: 100vh;
+    z-index: 100;
+}
+
+.user-avatar.volunteer {
+    background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+}
+
+.role-badge.volunteer {
+    background: rgba(16, 185, 129, 0.2);
+    color: #6ee7b7;
+}
+
+.volunteer-rank {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 24px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: 0 12px;
+    border-radius: 12px;
+}
+
+.rank-icon {
+    font-size: 28px;
+    color: #fcd34d;
+}
+
+.rank-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.rank-label {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.7);
+    text-transform: uppercase;
+}
+
+.rank-value {
+    font-size: 16px;
+    font-weight: 700;
+    color: #fcd34d;
+}
+
+/* Header - Volunteer */
+.dashboard-header.volunteer {
+    background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+    color: white;
+}
+
+.dashboard-header.volunteer .header-content h1 {
+    color: white;
+}
+
+.dashboard-header.volunteer .header-content p {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.btn-find-missions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    background: white;
+    color: #059669;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-find-missions:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Stats Grid - Volunteer */
+.stats-grid.volunteer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card.hours .stat-icon {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.stat-card.missions .stat-icon {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.stat-card.active .stat-icon {
+    background: #fed7aa;
+    color: #ea580c;
+}
+
+.stat-card.impact .stat-icon {
+    background: #fef08a;
+    color: #ca8a04;
+}
+
+/* Missions Grid */
+.missions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.mission-card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    position: relative;
+}
+
+.mission-card.active {
+    border-left: 4px solid #10b981;
+}
+
+.mission-status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.mission-card h3 {
+    font-size: 18px;
+    color: #1e3a5f;
+    margin-bottom: 12px;
+}
+
+.mission-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.mission-details span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.mission-progress {
+    margin-bottom: 16px;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #475569;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #10b981, #34d399);
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+.mission-volunteers {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 16px;
+}
+
+.btn-mission-action {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-mission-action:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.3);
+}
+
+/* Activity Timeline */
+.activity-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    background: #f8fafc;
+    border-radius: 12px;
+}
+
+.timeline-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.timeline-icon.check {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.timeline-icon.star {
+    background: #fef08a;
+    color: #ca8a04;
+}
+
+.timeline-icon.award {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.timeline-icon.join {
+    background: #fce7f3;
+    color: #db2777;
+}
+
+.timeline-content h4 {
+    font-size: 14px;
+    color: #1e3a5f;
+    margin-bottom: 4px;
+}
+
+.timeline-content p {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* Leaderboard */
+.leaderboard {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.leaderboard-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background: #f8fafc;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.leaderboard-item:hover {
+    background: #f1f5f9;
+}
+
+.leaderboard-item.rank-1 {
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+    border: 2px solid #fcd34d;
+}
+
+.leaderboard-item.rank-2 {
+    background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+    border: 2px solid #d1d5db;
+}
+
+.leaderboard-item.rank-3 {
+    background: linear-gradient(135deg, #fed7aa 0%, #fdba74 100%);
+    border: 2px solid #fb923c;
+}
+
+.leaderboard-item.current {
+    background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+    border: 2px solid #3b82f6;
+}
+
+.position {
+    width: 28px;
+    height: 28px;
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    color: #475569;
+}
+
+.leader-avatar {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.leader-avatar.you {
+    background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+}
+
+.leader-info {
+    flex: 1;
+}
+
+.leader-info h4 {
+    font-size: 15px;
+    color: #1e3a5f;
+    margin-bottom: 2px;
+}
+
+.leader-info p {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.leader-badge {
+    font-size: 24px;
+}
+
+/* Mission Card Large */
+.mission-card-large {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    margin-bottom: 20px;
+    border-left: 4px solid #10b981;
+}
+
+.mission-header {
+    margin-bottom: 20px;
+}
+
+.mission-header h3 {
+    font-size: 20px;
+    color: #1e3a5f;
+    margin-top: 10px;
+}
+
+.mission-body {
+    margin-bottom: 20px;
+}
+
+.mission-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.mission-progress.large .progress-bar {
+    height: 12px;
+}
+
+.mission-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.mission-actions .btn-primary {
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mission-actions .btn-secondary {
+    padding: 12px 24px;
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mission-actions .btn-secondary:hover {
+    border-color: #10b981;
+    color: #10b981;
+}
+
+/* Completed Missions Table */
+.completed-missions-table {
+    overflow-x: auto;
+}
+
+.completed-missions-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.completed-missions-table th,
+.completed-missions-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.completed-missions-table th {
+    background: #f8fafc;
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+}
+
+.completed-missions-table td {
+    font-size: 14px;
+    color: #1e3a5f;
+}
+
+.rating {
+    display: flex;
+    gap: 2px;
+}
+
+.star {
+    color: #d1d5db;
+}
+
+.star.filled {
+    color: #fbbf24;
+    fill: #fbbf24;
+}
+
+/* Available Missions */
+.available-missions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.available-mission-card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    position: relative;
+}
+
+.urgency-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.urgency-badge.high {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.urgency-badge.medium {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.urgency-badge.low {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.available-mission-card h3 {
+    font-size: 18px;
+    color: #1e3a5f;
+    margin-bottom: 12px;
+}
+
+.skills-required {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.skill-tag {
+    padding: 4px 12px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.btn-apply {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-apply:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.3);
+}
+
+/* Certifications */
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.cert-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 2px solid #e2e8f0;
+}
+
+.cert-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ca8a04;
+    font-size: 24px;
+}
+
+.cert-info {
+    flex: 1;
+}
+
+.cert-info h4 {
+    font-size: 15px;
+    color: #1e3a5f;
+    margin-bottom: 4px;
+}
+
+.cert-info p {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.cert-status {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.cert-status.active {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+/* Training Modules */
+.training-modules {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.training-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 12px;
+}
+
+.training-info {
+    flex: 1;
+}
+
+.training-info h4 {
+    font-size: 16px;
+    color: #1e3a5f;
+    margin-bottom: 4px;
+}
+
+.training-info p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.training-progress {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 200px;
+}
+
+.training-progress .progress-bar {
+    flex: 1;
+}
+
+.training-progress span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    width: 40px;
+}
+
+.btn-training {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-training.start {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    color: white;
+    border: none;
+}
+
+.btn-training.continue {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    color: white;
+    border: none;
+}
+
+.btn-training.completed {
+    background: #dcfce7;
+    color: #16a34a;
+    border: 2px solid #16a34a;
+    cursor: default;
+}
+
+/* Volunteer Profile Card */
+.volunteer-profile-card {
+    background: #f8fafc;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.volunteer-profile-card .profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 24px;
+}
+
+.profile-avatar.large {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+}
+
+.volunteer-profile-card .profile-info h3 {
+    font-size: 24px;
+    color: #1e3a5f;
+    margin-bottom: 6px;
+}
+
+.volunteer-profile-card .profile-info p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.profile-badges {
+    display: flex;
+    gap: 10px;
+}
+
+.profile-badges .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.profile-badges .badge.gold {
+    background: #fef3c7;
+    color: #ca8a04;
+}
+
+.profile-badges .badge.verified {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 24px;
+}
+
+.profile-stat {
+    text-align: center;
+}
+
+.profile-stat .value {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    color: #1e3a5f;
+}
+
+.profile-stat .label {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.profile-skills h4 {
+    font-size: 16px;
+    color: #1e3a5f;
+    margin-bottom: 12px;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.skill-badge {
+    padding: 8px 16px;
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 25px;
+    font-size: 13px;
+    color: #475569;
+}
+
+.volunteer-profile-card .profile-actions {
+    display: flex;
+    gap: 16px;
+}
+
+.volunteer-profile-card .btn-primary {
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.volunteer-profile-card .btn-secondary {
+    padding: 14px 28px;
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .stats-grid.volunteer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .missions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .available-missions-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .certifications-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-sidebar.volunteer {
+        display: none;
+    }
+
+    .dashboard-main {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .dashboard-header.volunteer {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .stats-grid.volunteer {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-actions {
+        flex-direction: column;
+    }
+
+    .available-missions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .training-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .training-progress {
+        width: 100%;
+    }
+
+    .profile-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .volunteer-profile-card .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+}

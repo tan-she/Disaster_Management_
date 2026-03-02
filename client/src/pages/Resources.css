@@ -1,0 +1,63 @@
+.resources-page {
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.page-header {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+  color: white;
+  padding: 60px 0;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.resources-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.resource-card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.resource-type {
+  display: inline-block;
+  padding: 4px 12px;
+  background: var(--light-blue);
+  color: var(--dark-blue);
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.resource-card h3 {
+  font-size: 20px;
+  color: var(--dark-blue);
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.resource-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.resource-info span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+
+
+
